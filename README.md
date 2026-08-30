@@ -5,9 +5,9 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=220&section=header&text=Ayush%20Nagre&fontSize=50&fontColor=00d4ff&animation=twinkling&fontAlignY=35&desc=Data%20Engineer%20•%20Big%20Data%20Enthusiast%20•%20Hadoop%20Developer&descSize=20&descAlignY=55"/>
 
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=for-the-badge&color=00d4ff" />
-<img src="https://img.shields.io/github/followers/YOUR_GITHUB_USERNAME?style=for-the-badge&color=00d4ff" />
-<img src="https://img.shields.io/github/stars/YOUR_GITHUB_USERNAME?style=for-the-badge&color=00d4ff" />
+<img src="https://komarev.com/ghpvc/?username=Ayush-N08&style=for-the-badge&color=00d4ff" />
+<img src="https://img.shields.io/github/followers/Ayush-N08?style=for-the-badge&color=00d4ff" />
+<img src="https://img.shields.io/github/stars/Ayush-N08?style=for-the-badge&color=00d4ff" />
 </p>
 
 </div>
