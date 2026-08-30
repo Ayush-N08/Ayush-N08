@@ -36,7 +36,7 @@ I'm a passionate Data Engineer and Big Data enthusiast focused on building scala
 
 <p align="center">
 
-<img src="https://skillicons.dev/icons?i=python,java,mysql,postgresql,git,github,vscode,linux,docker" />
+<img src="https://skillicons.dev/icons?i=python,java,mysql,postgresql,git,github,vscode,linux,docker,snowflake" />
 
 </p>
 
@@ -48,15 +48,15 @@ I'm a passionate Data Engineer and Big Data enthusiast focused on building scala
 ![Spark](https://img.shields.io/badge/Spark-FEAA2D?style=for-the-badge\&logo=apachespark\&logoColor=black)
 ![Sqoop](https://img.shields.io/badge/Sqoop-0096D6?style=for-the-badge)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge\&logo=linux\&logoColor=black)
-
+![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white)
 ---
 
 ## 🌐 Connect With Me
 
 <p align="center">
 
-<a href="https://github.com/Ayush-N08">
-<img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/>
+<a href="mailto:ayushnagre6@gmail.com">
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <a href="https://www.linkedin.com/in/ayush-nagre-475776266">
@@ -71,15 +71,15 @@ I'm a passionate Data Engineer and Big Data enthusiast focused on building scala
 
 <p align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=radical&count_private=true"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Ayush-N08&show_icons=true&theme=radical&count_private=true"/>
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=radical"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ayush-N08&layout=compact&theme=radical"/>
 
 </p>
 
 <p align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com?user=YOUR_GITHUB_USERNAME&theme=radical"/>
+<img src="https://github-readme-streak-stats.herokuapp.com?user=Ayush-N08&theme=radical"/>
 
 </p>
 
