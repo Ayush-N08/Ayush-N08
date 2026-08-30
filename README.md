@@ -20,13 +20,14 @@ I'm a passionate Data Engineer and Big Data enthusiast focused on building scala
 
 ### Current Focus
 
+* 🐍 Python for Data Processing
+* 🗄️ SQL & Database Management
+* ❄️ Snowflake
 * 🔥 Hadoop Ecosystem
 * 🐘 Hive & HBase
 * 🚀 Apache Spark
 * 🔄 Sqoop & Flume
 * ☁️ Cloud & Data Engineering
-* 🐍 Python for Data Processing
-* 🗄️ SQL & Database Management
 * 📊 Data Analytics
 
 ---
