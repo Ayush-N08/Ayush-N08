@@ -54,7 +54,7 @@ I'm a passionate Data Engineer and Big Data enthusiast focused on building scala
 
 <p align="center">
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
+<a href="https://github.com/Ayush-N08">
 <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
