@@ -71,15 +71,15 @@ I'm a passionate Data Engineer and Big Data enthusiast focused on building scala
 
 <p align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Ayush-N08&show_icons=true&theme=radical&count_private=true"/>
+<img height="180" src="https://ayush-github-stats.vercel.app/api?username=Ayush-N08&show_icons=true&theme=radical&count_private=true"/>
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ayush-N08&layout=compact&theme=radical"/>
+<!--<img height="180" src="https://ayush-github-stats.vercel.app/api?username=Ayush-N08&show_icons=true&theme=radical&count_private=true"/>-->
 
 </p>
 
 <p align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com?user=Ayush-N08&theme=radical"/>
+<img src="https://streak-stats.demolab.com?user=Ayush-N08&theme=radical"/>
 
 </p>
 
