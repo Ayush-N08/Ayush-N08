@@ -99,7 +99,7 @@ I'm a passionate Data Engineer and Big Data enthusiast focused on building scala
 
 <p align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YOUR_GITHUB_USERNAME&theme=radical"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ayush-N08&theme=radical"/>
 
 </p>
 
